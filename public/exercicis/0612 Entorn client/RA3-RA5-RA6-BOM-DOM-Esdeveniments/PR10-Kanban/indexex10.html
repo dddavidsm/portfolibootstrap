@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+	<meta charset="UTF-8">
+	<title>Kanban Senzill</title>
+	<style>
+		body { background: #1780c2; font-family: sans-serif; }
+		#kanban-board { display: flex; gap: 1em; justify-content: center; margin-top: 2em; }
+		.kanban-column {
+			background: #f4f4f4;
+			border-radius: 6px;
+			padding: 1em;
+			min-width: 220px;
+			min-height: 300px;
+			box-shadow: 0 2px 8px #0002;
+			display: flex;
+			flex-direction: column;
+		}
+		.kanban-title { font-weight: bold; margin-bottom: 1em; }
+		.kanban-list { flex: 1; min-height: 100px; }
+		.kanban-card {
+			background: #888;
+			color: #fff;
+			margin-bottom: 0.5em;
+			padding: 0.5em;
+			border-radius: 4px;
+			cursor: grab;
+			user-select: none;
+			transition: box-shadow 0.2s;
+		}
+		.kanban-card.dragging { opacity: 0.5; }
+		.kanban-placeholder {
+			height: 2.2em;
+			background: #b3e5fc;
+			border: 2px dashed #0288d1;
+			margin-bottom: 0.5em;
+			border-radius: 4px;
+		}
+		.kanban-column.highlight {
+			border: 2px solid #0288d1;
+		}
+	</style>
+</head>
+<body>
+	<div id="kanban-board"></div>
+	<script type="module" src="./ex10DnD.js"></script>
+</body>
+</html>

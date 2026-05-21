@@ -1,0 +1,26 @@
+.quadrat1 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  margin: 100px auto;
+  transition: transform 2s; /* transició suau durant 2 segons */
+}
+.quadrat2 {
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+  margin: 100px auto;
+  transition: transform 2s; /* transició suau durant 2 segons */
+}
+
+/* Quan el ratolí passa per sobre */
+.quadrat1:hover {
+  transform: scaleX(3); /* creix només en l’eix horitzontal (3 vegades més ample) */
+  transition-duration: 2s;
+
+}
+
+.quadrat1:hover + .quadrat2 {
+  transform: scaleX(3); /* creix només en l’eix vertical (3 vegades més alt) */
+  transition-delay: 2s;
+}

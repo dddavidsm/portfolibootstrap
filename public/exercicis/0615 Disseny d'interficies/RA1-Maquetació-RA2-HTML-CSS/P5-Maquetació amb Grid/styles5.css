@@ -1,0 +1,45 @@
+.grid-container5 {
+  display: grid;
+  grid-template-columns: 0.9fr 1.8fr 1fr 1fr 1fr;
+  grid-template-rows: 0.35fr 2.4fr 0.3fr; 
+  grid-template-areas:
+    "cell1-5 cell5-5 cell3-5 cell3-5 cell3-5"  
+    "cell2-5 cell5-5 cell4-5 cell4-5 cell4-5"  
+    "cell2-5 cell5-5 cell7-5 cell8-5 cell6-5";
+  gap: 18px;
+  background: #222;      
+  padding: 24px;          
+  min-height: 70vh;
+  max-width: 950px;
+  margin: 40px auto;
+}
+
+.cell1-5, .cell2-5, .cell3-5, .cell4-5, .cell5-5, .cell6-5, .cell7-5, .cell8-5 { border: none; }
+
+.cell1-5 { grid-area: cell1-5; background: #c44; }     
+.cell2-5 { grid-area: cell2-5; background: #d4b23a; }   
+.cell3-5 { grid-area: cell3-5; background: #3a5ad4; }   
+.cell4-5 { 
+  grid-area: cell4-5; background: #fff; 
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  padding: 20px;
+}
+.cell5-5 { grid-area: cell5-5; background: #b43a3a; }   
+.cell6-5 { grid-area: cell6-5; background: #d4b23a; }    
+.cell7-5 { grid-area: cell7-5; background: #fff; }      
+.cell8-5 { grid-area: cell8-5; background: #3a5ad4; }    
+
+.cell4-5 h1 {
+  font-size: 3.4em;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 800;
+  text-align: right;
+}
+.cell4-5 p {
+  font-size: 0.95em;
+  margin-top: 1em;
+  line-height: 1.35;
+  text-align: justify;
+  max-width: 80%;
+}

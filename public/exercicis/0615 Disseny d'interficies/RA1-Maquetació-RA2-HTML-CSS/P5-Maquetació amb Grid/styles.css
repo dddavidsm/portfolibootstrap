@@ -1,0 +1,195 @@
+.grid-container {
+    font-family: Arial, Helvetica, sans-serif;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  background-color: #7a8a94;
+    max-width: 70vh;
+    text-align: center;
+    
+}
+.grid-cell{
+    color: white;
+border: 0.5mm white solid;
+padding: 20px;
+}
+
+.grid-container2 {
+  background-color: #7a8a94;
+  margin-top: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  max-width: 70vh;
+  text-align: center;
+}
+
+.header {
+  grid-column: 1 / 4;
+  grid-row: 1 / 2;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+}
+
+.cell2 {
+  grid-column: 1 / 2;
+  grid-row: 2 / 4;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+}
+
+.cell3 {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+}
+
+.cell4 {
+  grid-column: 3 / 4;
+  grid-row: 2 / 3;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+}
+
+.cell5 {
+  grid-column: 2 / 3;
+  grid-row: 3 / 4;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+}
+
+.cell6 {
+  grid-column: 3 / 4;
+  grid-row: 3 / 4;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+}
+
+
+.grid-container3 {
+  background-color: #7a8a94;
+  margin-top: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  grid-template-areas:
+    "header header header"
+    "cell2 cell3 cell4"
+    "cell2 cell5 cell6";
+  max-width: 70vh;
+  text-align: center;
+}
+
+.header3 {
+  grid-area: header;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}
+
+.cell2-3 {
+  grid-area: cell2;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}
+
+.cell3-3 {
+  grid-area: cell3;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}
+
+.cell4-3 {
+  grid-area: cell4;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}
+
+.cell5-3 {
+  grid-area: cell5;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}
+
+.cell6-3 {
+  grid-area: cell6;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}
+
+
+.grid-container4 {
+  margin-top: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  max-width: 70vh;
+  text-align: center;
+  background-color: #7a8a94;
+
+}
+
+.cell1-4 {
+  grid-column: 1 / 3;
+  grid-row: 1 / 2;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}
+
+.cell2-4 {
+  grid-column: 3 / 5;
+  grid-row: 1 / 2;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}
+
+.cell3-4 {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}
+
+.cell4-4 {
+  grid-column: 2 / 5; 
+  grid-row: 2 / 3;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}
+
+.cell5-4 {
+  grid-column: 1 / 5;
+  grid-row: 3 / 4;
+  color: white;
+  padding: 20px;
+  border: 0.5mm white solid;
+  background-color: #7a8a94;
+}

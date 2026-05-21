@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercici 1 - Layout Responsive</title>
+    <style>
+        /*  Variables de tema per defecte (clar) */
+        :root {
+            --bg-page: #ffffff;
+            --bg-container: #f5f5f5;
+            --color-orange: #f39c12;
+            --color-yellow: #c8d630;
+            --color-blue: #3498db;
+            --color-gray: #d5d5d5;
+            --border-color: #cccccc;
+        }
+
+        /*  Tema fosc segons preferència del sistema  */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-page: #1a1a1a;
+                --bg-container: #2a2a2a;
+                --color-orange: #b8730d;
+                --color-yellow: #8a9420;
+                --color-blue: #2471a3;
+                --color-gray: #555555;
+                --border-color: #444444;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-page);
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: var(--bg-container);
+            border: 1px solid var(--border-color);
+            padding: 10px;
+            display: grid;
+            gap: 10px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .box {
+            min-height: 60px;
+            border-radius: 2px;
+        }
+
+        .header-1 { background-color: var(--color-orange); }
+        .header-2 { background-color: var(--color-orange); }
+        .main     { background-color: var(--color-yellow); min-height: 100px; }
+        .blue-1   { background-color: var(--color-blue); }
+        .blue-2   { background-color: var(--color-blue); }
+        .blue-3   { background-color: var(--color-blue); }
+        .gray-1   { background-color: var(--color-gray); }
+        .gray-2   { background-color: var(--color-gray); }
+
+        /*  MÒBIL: 320px  */
+        .container {
+            grid-template-columns: 1fr;
+            grid-template-areas:
+                "header-1"
+                "header-2"
+                "main"
+                "blue-1"
+                "blue-2"
+                "blue-3"
+                "gray-1"
+                "gray-2";
+        }
+
+        .header-1 { grid-area: header-1; }
+        .header-2 { grid-area: header-2; }
+        .main     { grid-area: main; }
+        .blue-1   { grid-area: blue-1; }
+        .blue-2   { grid-area: blue-2; }
+        .blue-3   { grid-area: blue-3; }
+        .gray-1   { grid-area: gray-1; }
+        .gray-2   { grid-area: gray-2; }
+
+        /*  ESCRIPTORI: 768px  */
+        @media (min-width: 768px) {
+            .container {
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-areas:
+                    "header-1 header-1 header-1"
+                    "header-2 header-2 header-2"
+                    "main     main     main"
+                    "blue-1   blue-2   blue-3"
+                    "gray-1   gray-1   gray-2";
+            }
+        }
+
+        /*  ESCRIPTORI: 1024px  */
+        @media (min-width: 1024px) {
+            .container {
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-areas:
+                    "header-1 header-1 header-2"
+                    "main     main     main"
+                    "blue-1   blue-2   blue-3"
+                    "gray-1   gray-1   gray-2";
+            }
+        }
+
+        .label {
+            text-align: center;
+            color: var(--color-gray);
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <p class="label">Redimensiona la finestra per veure els canvis (320px / 768px / 1024px)</p>
+    <div class="container">
+        <div class="box header-1"></div>
+        <div class="box header-2"></div>
+        <div class="box main"></div>
+        <div class="box blue-1"></div>
+        <div class="box blue-2"></div>
+        <div class="box blue-3"></div>
+        <div class="box gray-1"></div>
+        <div class="box gray-2"></div>
+    </div>
+</body>
+</html>

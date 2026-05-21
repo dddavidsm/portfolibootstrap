@@ -1,0 +1,32 @@
+.wrap{
+  display:flex; gap:60px; align-items:flex-start; justify-content:center; margin:40px 0;
+  font-family:system-ui, Arial, sans-serif;
+}
+
+/* taulell comú */
+.board{
+  position:relative; width:160px; height:160px;
+  border-radius:12px; isolation:isolate;
+}
+.board .under{
+  position:absolute; inset:0; display:grid; place-items:center; z-index:0;
+  font-weight:700; font-size:28px; color:#222;
+}
+
+/* quadrants */
+.tile{ position:absolute; width:80px; height:80px; transition:transform .7s ease, z-index .2s; border-radius:8px; z-index:2; }
+.tl{ top:0; left:0; background:#e21; }     /* vermell */
+.tr{ top:0; left:80px; background:#ffea00;}/* groc   */
+.bl{ top:80px; left:0; background:#163dff;}/* blau   */
+.br{ top:80px; left:80px; background:#118b11;}/* verd */
+
+/* ---------- 2) OBERTURA LATERAL (cap a esquerra/dreta) ---------- */
+/* fem de “frontissa” el costat exterior */
+.open .tl, .open .bl{ transform-origin:left center; }
+.open .tr, .open .br{ transform-origin:right center; }
+
+/* a hover: gir + lleu separació horitzontal per deixar veure el text */
+.open:hover .tl, .open:focus-within .tl{ transform:rotate(-90deg) translateX(-40px); }
+.open:hover .bl, .open:focus-within .bl{ transform:rotate(-90deg) translateX(-40px); }
+.open:hover .tr, .open:focus-within .tr{ transform:rotate(90deg)  translateX(40px); }
+.open:hover .br, .open:focus-within .br{ transform:rotate(90deg)  translateX(40px); }

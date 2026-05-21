@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemple de pila i cua</title>
+</head>
+<body>
+  <h1>Exemple de pila i cua</h1>
+
+  <form id="formulariPila">
+    <label for="entradaPila">Valor per a la pila:</label>
+    <input id="entradaPila" name="entradaPila" type="text" required>
+    <button type="submit">Afegir a la pila</button>
+    <button type="button" id="btnTreurePila">Treure de la pila</button>
+  </form>
+
+  <p><strong>Pila:</strong> <span id="estatPila">(buida)</span></p>
+
+  <form id="formulariCua">
+    <label for="entradaCua">Valor per a la cua:</label>
+    <input id="entradaCua" name="entradaCua" type="text" required>
+    <button type="submit">Afegir a la cua</button>
+    <button type="button" id="btnTreureCua">Treure de la cua</button>
+  </form>
+
+  <p><strong>Cua:</strong> <span id="estatCua">(buida)</span></p>
+
+  <script>
+    const pila = [];
+    const cua = [];
+
+    const formulariPila = document.getElementById('formulariPila');
+    const formulariCua = document.getElementById('formulariCua');
+    const entradaPila = document.getElementById('entradaPila');
+    const entradaCua = document.getElementById('entradaCua');
+    const btnTreurePila = document.getElementById('btnTreurePila');
+    const btnTreureCua = document.getElementById('btnTreureCua');
+    const estatPila = document.getElementById('estatPila');
+    const estatCua = document.getElementById('estatCua');
+
+    function actualitzar() {
+      estatPila.textContent = pila.length ? pila.join(', ') : '(buida)';
+      estatCua.textContent = cua.length ? cua.join(', ') : '(buida)';
+    }
+
+    formulariPila.addEventListener('submit', function (event) {
+      event.preventDefault();
+      pila.push(entradaPila.value);
+      formulariPila.reset();
+      actualitzar();
+    });
+
+    btnTreurePila.addEventListener('click', function () {
+      pila.pop();
+      actualitzar();
+    });
+
+    formulariCua.addEventListener('submit', function (event) {
+      event.preventDefault();
+      cua.push(entradaCua.value);
+      formulariCua.reset();
+      actualitzar();
+    });
+
+    btnTreureCua.addEventListener('click', function () {
+      cua.shift();
+      actualitzar();
+    });
+  </script>
+</body>
+</html>

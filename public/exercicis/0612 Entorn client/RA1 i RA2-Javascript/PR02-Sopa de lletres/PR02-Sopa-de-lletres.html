@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sopa de Lletres</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      font-size: 20px;
+    }
+
+    td {
+      width: 30px;
+      height: 30px;
+      border: 1px solid #ccc;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    #paraulesTrobades {
+      font-size: 1.5em;
+      color: red;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Sopa de Lletres</h1>
+  <table>
+    <tr>
+      <td>l</td>
+      <td>z</td>
+      <td>x</td>
+      <td>h</td>
+      <td>c</td>
+      <td>u</td>
+      <td>w</td>
+      <td>m</td>
+      <td>w</td>
+      <td>f</td>
+      <td>t</td>
+    </tr>
+    <tr>
+      <td>b</td>
+      <td>x</td>
+      <td>y</td>
+      <td>j</td>
+      <td>d</td>
+      <td>n</td>
+      <td>c</td>
+      <td>s</td>
+      <td>s</td>
+      <td>j</td>
+      <td>k</td>
+    </tr>
+    <tr>
+      <td>a</td>
+      <td>f</td>
+      <td>r</td>
+      <td>o</td>
+      <td>n</td>
+      <td>t</td>
+      <td>e</td>
+      <td>n</td>
+      <td>d</td>
+      <td>a</td>
+      <td>q</td>
+    </tr>
+    <tr>
+      <td>c</td>
+      <td>o</td>
+      <td>u</td>
+      <td>r</td>
+      <td>c</td>
+      <td>h</td>
+      <td>t</td>
+      <td>t</td>
+      <td>p</td>
+      <td>v</td>
+      <td>t</td>
+    </tr>
+    <tr>
+      <td>k</td>
+      <td>s</td>
+      <td>c</td>
+      <td>d</td>
+      <td>p</td>
+      <td>f</td>
+      <td>q</td>
+      <td>n</td>
+      <td>z</td>
+      <td>a</td>
+      <td>k</td>
+    </tr>
+    <tr>
+      <td>e</td>
+      <td>h</td>
+      <td>s</td>
+      <td>a</td>
+      <td>d</td>
+      <td>c</td>
+      <td>p</td>
+      <td>i</td>
+      <td>y</td>
+      <td>s</td>
+      <td>j</td>
+    </tr>
+    <tr>
+      <td>n</td>
+      <td>f</td>
+      <td>t</td>
+      <td>t</td>
+      <td>t</td>
+      <td>s</td>
+      <td>q</td>
+      <td>s</td>
+      <td>t</td>
+      <td>c</td>
+      <td>l</td>
+    </tr>
+    <tr>
+      <td>d</td>
+      <td>j</td>
+      <td>w</td>
+      <td>m</td>
+      <td>k</td>
+      <td>g</td>
+      <td>m</td>
+      <td>a</td>
+      <td>b</td>
+      <td>r</td>
+      <td>e</td>
+    </tr>
+    <tr>
+      <td>z</td>
+      <td>a</td>
+      <td>a</td>
+      <td>s</td>
+      <td>l</td>
+      <td>w</td>
+      <td>a</td>
+      <td>e</td>
+      <td>n</td>
+      <td>i</td>
+      <td>a</td>
+    </tr>
+    <tr>
+      <td>f</td>
+      <td>d</td>
+      <td>l</td>
+      <td>f</td>
+      <td>l</td>
+      <td>h</td>
+      <td>w</td>
+      <td>n</td>
+      <td>w</td>
+      <td>p</td>
+      <td>j</td>
+    </tr>
+    <tr>
+      <td>e</td>
+      <td>a</td>
+      <td>h</td>
+      <td>l</td>
+      <td>d</td>
+      <td>x</td>
+      <td>a</td>
+      <td>p</td>
+      <td>s</td>
+      <td>t</td>
+      <td>n</td>
+    </tr>
+  </table>
+
+  <div id="paraulesTrobades"></div>
+
+  <h2>Paraules a cercar</h2>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JAVASCRIPT</li>
+    <li>WEB</li>
+    <li>FRONTEND</li>
+    <li>BACKEND</li>
+    <li>DEVELOPER</li>
+    <li>SERVER</li>
+  </ul>
+
+  <script>
+    let diccionari = ['HTML', 'CSS', 'JAVASCRIPT', 'WEB', 'FRONTEND', 'BACKEND', 'DEVELOPER', 'SERVER'];
+    let sopa = [
+      ['L', 'Z', 'X', 'H', 'C', 'U', 'W', 'M', 'W', 'F', 'T'],
+      ['B', 'X', 'Y', 'J', 'D', 'N', 'C', 'S', 'S', 'J', 'K'],
+      ['A', 'F', 'R', 'O', 'N', 'T', 'E', 'N', 'D', 'A', 'Q'],
+      ['C', 'O', 'U', 'R', 'C', 'H', 'T', 'T', 'P', 'V', 'T'],
+      ['K', 'S', 'C', 'D', 'P', 'F', 'Q', 'N', 'Z', 'A', 'K'],
+      ['E', 'H', 'S', 'A', 'D', 'C', 'P', 'I', 'Y', 'S', 'J'],
+      ['N', 'F', 'T', 'T', 'T', 'S', 'Q', 'S', 'T', 'C', 'L'],
+      ['D', 'J', 'W', 'M', 'K', 'G', 'M', 'A', 'B', 'R', 'E'],
+      ['Z', 'A', 'A', 'S', 'L', 'W', 'A', 'E', 'N', 'I', 'A'],
+      ['F', 'D', 'L', 'F', 'L', 'H', 'W', 'N', 'W', 'P', 'J'],
+      ['E', 'A', 'H', 'L', 'D', 'X', 'A', 'P', 'S', 'T', 'N']
+    ];
+
+    // Celdas de la tabla para pintar
+    let cel·les = Array.from(document.querySelectorAll("table tr")).map(tr =>
+      Array.from(tr.querySelectorAll("td"))
+    );
+
+    // Pintar coordenadas halladas
+    function marcaLletres(coords) {
+      coords.forEach(([i, j]) => {
+        cel·les[i][j].style.backgroundColor = "yellow";
+      });
+    }
+
+    // --- Horizontal (izq → der)
+    function cercaHoritzontal() {
+      let trobades = [];
+      for (let i = 0; i < sopa.length; i++) {
+        let fila = sopa[i].join('');
+        for (let p of diccionari) {
+          let idx = fila.indexOf(p);
+          if (idx !== -1) {
+            trobades.push(p);
+            let coords = [];
+            for (let k = 0; k < p.length; k++) coords.push([i, idx + k]);
+            marcaLletres(coords);
+          }
+        }
+      }
+      return trobades;
+    }
+
+    // --- Vertical (arriba → abajo)
+    function cercaVertical() {
+      let trobades = [];
+      for (let j = 0; j < sopa[0].length; j++) {
+        let columna = sopa.map(f => f[j]).join('');
+        for (let p of diccionari) {
+          let idx = columna.indexOf(p);
+          if (idx !== -1) {
+            trobades.push(p);
+            let coords = [];
+            for (let k = 0; k < p.length; k++) coords.push([idx + k, j]);
+            marcaLletres(coords);
+          }
+        }
+      }
+      return trobades;
+    }
+
+    // --- Diagonal descendente ↘ (izq → der, bajando)
+    function cercaDiagonalDesc() {
+      let trobades = [];
+      const rows = sopa.length, cols = sopa[0].length;
+
+      for (let i = 0; i < rows; i++) {
+        for (let j = 0; j < cols; j++) {
+          for (let p of diccionari) {
+            let ok = true;
+            let coords = [];
+            for (let k = 0; k < p.length; k++) {
+              let x = i + k, y = j + k;
+              if (x >= rows || y >= cols || sopa[x][y] !== p[k]) { ok = false; break; }
+              coords.push([x, y]);
+            }
+            if (ok) { trobades.push(p); marcaLletres(coords); }
+          }
+        }
+      }
+      return trobades;
+    }
+
+    // --- Diagonal ascendente ↗ (izq → der, subiendo)
+    function cercaDiagonalAsc() {
+      let trobades = [];
+      const rows = sopa.length, cols = sopa[0].length;
+
+      for (let i = 0; i < rows; i++) {
+        for (let j = 0; j < cols; j++) {
+          for (let p of diccionari) {
+            let ok = true;
+            let coords = [];
+            for (let k = 0; k < p.length; k++) {
+              let x = i - k, y = j + k;
+              if (x < 0 || y >= cols || sopa[x][y] !== p[k]) { ok = false; break; }
+              coords.push([x, y]);
+            }
+            if (ok) { trobades.push(p); marcaLletres(coords); }
+          }
+        }
+      }
+      return trobades;
+    }
+
+    // --- Mostrar resultados
+    function mostraParaules() {
+      let paraules = [
+        ...cercaHoritzontal(),
+        ...cercaVertical(),
+        ...cercaDiagonalDesc(), // ↘
+        ...cercaDiagonalAsc()   // ↗ (aquí se encuentra WEB)
+      ];
+
+      paraules = [...new Set(paraules)]; // sin duplicados
+      document.getElementById("paraulesTrobades").innerText =
+        paraules.length ? "Paraules trobades: " + paraules.join(', ') : "Cap paraula trobada";
+    }
+
+    window.onload = mostraParaules;
+
+
+  </script>
+</body>
+
+</html>

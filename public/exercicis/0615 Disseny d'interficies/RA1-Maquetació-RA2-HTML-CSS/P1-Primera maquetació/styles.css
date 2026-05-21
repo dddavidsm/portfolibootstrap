@@ -1,0 +1,129 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-image: url(dark_wavy_shape_background.jpg);
+    background-size: cover;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container-box {
+    width: 350px;
+    background: rgba(30, 30, 30, 0.5);
+    margin: auto;
+    border-radius: 16px;
+    border: 1px solid #fff;
+    text-align: left;
+    padding: 32px 28px 24px 28px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 32px rgba(0,0,0,0.3);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 32px;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.input-field {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #fff;
+    margin-bottom: 8px;
+    padding: 8px 36px 8px 0;
+    color: #fff;
+    font-size: 1em;
+    width: 100%;
+    outline: none;
+    position: relative;
+}
+
+.input-field::placeholder {
+    color: #fff;
+    opacity: 0.7;
+}
+
+.input-field[type="email"] {
+    background-image: url(icons/mail_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg);
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 20px 20px;
+}
+
+.input-field[type="password"] {
+    background-image: url(icons/lock_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg);
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 20px 20px;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+#remember {
+    accent-color: #fff;
+}
+
+label[for="remember"] {
+    font-size: 0.95em;
+    margin-right: 8px;
+}
+
+.link-main {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95em;
+    margin-left: 16px;
+    transition: text-decoration 0.2s;
+}
+
+.link-main:hover {
+    text-decoration: underline;
+}
+
+.btn-main {
+    background: #fff;
+    color: #222;
+    border-radius: 28px;
+    width: 100%;
+    height: 40px;
+    border: none;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin: 16px 0 8px 0;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-main:hover {
+    background: #eee;
+    color: #111;
+}
+
+p {
+    text-align: center;
+    margin-top: 8px;
+    font-size: 1em;
+}
+
+p b a.link-main {
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}

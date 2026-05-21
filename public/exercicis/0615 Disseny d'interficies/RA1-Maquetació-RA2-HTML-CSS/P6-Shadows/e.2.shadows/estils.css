@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #fafafa;
+}
+
+.text-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.monoton {
+  font-family: "Monoton", sans-serif;
+  font-size: 80px;
+  color: #e94e3f;
+  text-shadow: 3px 3px 0 #fcd757, 6px 6px 0 #f9a620;
+}
+
+.bungee {
+  font-family: "Bungee", sans-serif;
+  font-size: 80px;
+  color: #1ee3cf;
+  background: #e6e6e6;
+  padding: 20px;
+  text-shadow: 5px 5px 0 #00adb5, 8px 8px 0 #393e46;
+}
+
+.codystar {
+  font-family: "Codystar", sans-serif;
+  font-size: 80px;
+  color: #0077ff;
+  text-shadow: 0 0 10px #0077ff, 0 0 20px #00ccff, 0 0 30px #66ffff;
+}

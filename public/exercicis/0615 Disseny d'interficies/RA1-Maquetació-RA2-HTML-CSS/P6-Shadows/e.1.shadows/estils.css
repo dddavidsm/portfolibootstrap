@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 100px;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  border-radius: 8px;
+  border: 1px solid #999;
+  background: white;
+}
+
+.shadow1 {
+  box-shadow: 5px 5px 0 red;
+}
+
+.shadow2 {
+  box-shadow: 5px 5px 15px red;
+}
+
+.shadow3 {
+  box-shadow: 0 0 0 4px red;
+}
+
+.shadow4 {
+  box-shadow: 0 0 10px red inset;
+}
+
+.shadow5 {
+  box-shadow: inset 0 0 40px red;
+}
+
+.shadow6 {
+  box-shadow: -10px 10px 0 red, -15px 15px 0 pink;
+}
+
+.shadow7 {
+  box-shadow: 
+  2mm -2mm 0  0mm red, 
+  5mm 5mm 0 1mm white;
+}
+
+.shadow8 {
+  box-shadow: 0 0 0 5px red, 0 0 0 10px orange, 0 0 0 15px yellow, 0 0 0 20px blue;
+}
+
+.shadow9 {
+  box-shadow: 
+    0 0 0 1mm blue,
+    -4mm 4mm 0 0mm white,
+    -4mm 4mm 0 1mm green,
+    -8mm 8mm 0 0mm white,
+    -8mm 8mm 0 1mm yellow,
+    -12mm 12mm 0 0mm white,
+    -12mm 12mm 0 1mm orange,
+    -16mm 16mm 0 0mm white,
+    -16mm 16mm 0 1mm pink,
+    -20mm 20mm 0 0mm white,
+    -20mm 20mm 0 1mm red;
+
+}
+

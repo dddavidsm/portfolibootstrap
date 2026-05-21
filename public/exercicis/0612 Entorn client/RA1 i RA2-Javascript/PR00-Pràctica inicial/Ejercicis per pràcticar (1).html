@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    //#1 EL FAMOSO BIZZ FIZZ
+    for (let i = 1; i <= 100; i++) {
+      if (i % 3 === 0 && i % 5 === 0) {
+        console.log("fizzbuzz");
+      } else if (i % 3 === 0) {
+        console.log("fizz");
+      } else if (i % 5 === 0) {
+        console.log("buzz");
+      } else {
+        console.log(i);
+      }
+    }
+
+
+    //#2 ANAGRAMA
+    {
+
+      function isAnagrama(p1, p2) {
+        let sameSize = p1.length === p2.length;
+        let result = false;
+        let countletters = 0;
+        if (sameSize) {
+          for (let i = 0; i < p1.length; i++) {
+            for (let j = 0; j < p2.length; j++) {
+              if (p1[i] === p2[j]) {
+                countletters++;
+                break;
+              }
+            }
+          }
+          if (countletters === p1.length) {
+            result = true;
+          }
+        }
+      }
+    }
+
+    //#3 FIBONACCI
+    {
+      let a = 0;
+      let b = 1;
+
+      for (let i = 0; i < 50; i++) {
+        console.log(a);      // mostramos el número actual
+        let next = a + b;    // calculamos el siguiente
+        a = b;               // movemos los valores
+        b = next;
+      }
+
+
+    }
+
+
+    //#4 NUMERO PRIMO
+    {
+      function isPrimo(num) {
+        if (num <= 1) return false; // Los números menores o iguales a 1 no son primos
+        for (let i = 2; i <= Math.sqrt(num); i++) {
+          if (num % i === 0) {
+            return false; // Encontramos un divisor, no es primo
+          }
+        }
+        return true; // No encontramos divisores, es primo
+      }
+    }
+
+
+    //#5 AREA POLIGONO
+    {
+      function areaPoligono(Lados, LongitudLado) {
+        let area = (Lados * LongitudLado ^ 2) / (4 * Math.tan(Math.PI / Lados));
+        return area;
+      }
+
+    }
+
+
+    //#6 ASPECTO RATIO IMAGEN
+    {
+    }
+
+
+    //#7  INVERTIR CADENA
+    {
+      function invertirCadena(cadena) {
+        let resultado = "";
+        for (let i = cadena.length - 1; i >= 0; i--) {
+          resultado += cadena[i];
+        }
+        return resultado;
+      }
+
+    }
+
+    //#8 contador de palabras
+
+    {
+      let texto = "Hola buenas , este es un texto de ejemplo para contar palabras";
+
+      // Quitamos espacios extra al principio y final, y separamos por espacios
+      let palabras = texto.trim().split(/\s+/);
+
+      console.log("Número de palabras:", palabras.length);
+
+
+    }
+
+
+    //#9 DECIMAL A BINARIO
+    {
+      function decimalABinario(num) {
+        let binario = "";
+        while (num > 0) {
+          binario = (num % 2) + binario;
+          num = Math.floor(num / 2);
+        }
+        return binario;
+      }
+
+    }
+
+
+    //#10 CODIGO MORSE
+    {
+
+      // Diccionario Morse básico
+      const morse = {
+        "A": ".-", "B": "-...", "C": "-.-.",
+        "D": "-..", "E": ".", "F": "..-.",
+        "G": "--.", "H": "....", "I": "..",
+        "J": ".---", "K": "-.-", "L": ".-..",
+        "M": "--", "N": "-.", "O": "---",
+        "P": ".--.", "Q": "--.-", "R": ".-.",
+        "S": "...", "T": "-", "U": "..-",
+        "V": "...-", "W": ".--", "X": "-..-",
+        "Y": "-.--", "Z": "--..",
+        "0": "-----", "1": ".----", "2": "..---",
+        "3": "...--", "4": "....-", "5": ".....",
+        "6": "-....", "7": "--...", "8": "---..",
+        "9": "----.",
+        " ": "/"  // Separador para espacios
+      };
+
+      let texto = "hola mundo";  // Puedes cambiar esto
+      let textoMayus = texto.toUpperCase();
+      let resultado = "";
+
+      for (let letra of textoMayus) {
+        if (morse[letra]) {
+          resultado += morse[letra] + " ";
+        }
+      }
+
+      console.log("Texto original:", texto);
+      console.log("En código morse:", resultado.trim());
+
+    }
+
+  </script>
+
+</body>
+
+</html>

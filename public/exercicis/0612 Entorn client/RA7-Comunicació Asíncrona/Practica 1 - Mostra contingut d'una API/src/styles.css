@@ -1,0 +1,100 @@
+/* Estilos generales para imitar la fuente y el fondo */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Contenedor principal de la lista */
+.feed-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid #e6e6e6;
+    border-radius: 4px;
+}
+
+/* Estilo de cada comentario (tarjeta) */
+.post {
+    display: flex;
+    padding: 20px;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+/* Quitamos el borde inferior al último elemento */
+.post:last-child {
+    border-bottom: none;
+}
+
+/* Contenedor del avatar */
+.avatar-container {
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #f0f0f0;
+}
+
+/* Contenedor del texto */
+.content-container {
+    flex-grow: 1;
+}
+
+/* Nombre del autor */
+.author-name {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #111;
+}
+
+/* Texto del comentario */
+.post-text {
+    margin: 0 0 15px 0;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #444;
+}
+
+/* Enlaces */
+.post-text a {
+    color: #2b7bb9;
+    text-decoration: none;
+}
+
+.post-text a:hover {
+    text-decoration: underline;
+}
+
+/* Sección de acciones (icono de comentario) */
+.actions {
+    display: flex;
+    align-items: center;
+    color: #999;
+    font-size: 14px;
+    cursor: pointer; /* Añadimos el cursor de la mano para indicar que es clicable */
+    transition: color 0.2s;
+    width: fit-content;
+}
+
+.actions:hover {
+    color: #666;
+}
+
+.actions svg {
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+    fill: none;
+    stroke: currentColor; /* Usa el color del texto actual */
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+} 

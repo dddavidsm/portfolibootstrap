@@ -1,0 +1,188 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="icon" href="https://www.google.com/favicon.ico">
+<title>Ejercicio 8</title>
+
+<style type="text/css">
+body {
+	font-family: "Segoe UI", system-ui, sans-serif;
+	background: #fdf6ec;
+	margin: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 100vh;
+}
+
+.card {
+	background: #fffaf4;
+	border-radius: 16px;
+	box-shadow: 0 12px 38px rgba(0,0,0,0.08);
+	padding: 30px;
+	width: 520px;
+}
+
+.title {
+	margin: 0 0 6px;
+	font-size: 28px;
+	font-weight: 700;
+	color: #2f2434;
+}
+
+.subtitle {
+	margin: 0 0 22px;
+	color: #5d5564;
+	font-size: 15px;
+}
+
+.field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin-bottom: 14px;
+}
+
+label {
+	font-size: 13px;
+	color: #3d3f4f;
+}
+
+input[type="email"],
+input[type="password"] {
+	width: 100%;
+	border: 1px solid #e1d7cb;
+	border-radius: 8px;
+	padding: 12px;
+	font-size: 15px;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+	background: #fffdf9;
+}
+
+input:focus {
+	outline: none;
+	border-color: #d1c44c;
+	box-shadow: 0 0 0 3px rgba(197,91,144,0.18);
+	background: #fff;
+}
+
+.rules {
+	list-style: none;
+	padding: 0;
+	margin: 10px 0 22px;
+	display: grid;
+	gap: 6px;
+	color: #4f5365;
+	font-size: 14px;
+}
+
+.rule {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.rule .icon {
+	display: inline-flex;
+	width: 18px;
+	justify-content: center;
+	border-radius: 50%;
+	font-size: 12px;
+	height: 18px;
+	align-items: center;
+	font-weight: 700;
+	background: #f0e5d8;
+	color: #7b716b;
+}
+
+.rule.valid .icon {
+	background: #e8f7ed;
+	color: #2da567;
+}
+
+.rule.invalid .icon {
+	background: #fbe6e2;
+	color: #c24747;
+}
+
+.primary {
+	width: 100%;
+	background: #c55b90;
+	border: none;
+	color: #fffaf4;
+	font-size: 16px;
+	font-weight: 600;
+	border-radius: 999px;
+	padding: 14px;
+	cursor: pointer;
+	transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+.primary:disabled {
+	opacity: 0.55;
+	cursor: not-allowed;
+}
+
+.primary:not(:disabled):hover {
+	background: #b34f82;
+}
+
+.oauth {
+	margin-top: 14px;
+	width: 100%;
+	border-radius: 999px;
+	padding: 12px;
+	border: 1px solid #e1d7cb;
+	background: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	font-size: 15px;
+	color: #3d3f4f;
+	cursor: pointer;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.oauth img { width: 18px; height: 18px; }
+
+.oauth:hover {
+	border-color: #d2c5b6;
+	box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+}
+
+.muted {
+	color: #8b7e85;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+	<h1 class="title">Get access to everything.</h1>
+	<p class="subtitle">Sign up for a free account for exclusive access to our site.</p>
+	<form id="signup-form" novalidate>
+		<div class="field">
+			<label for="email">Enter your email</label>
+			<input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+		</div>
+		<div class="field">
+			<label for="password">Password</label>
+			<input id="password" name="password" type="password" autocomplete="new-password" placeholder="••••••••" required />
+		</div>
+		<ul class="rules" id="rules">
+			<li class="rule invalid" data-rule="length"><span class="icon">✕</span>Password must be over 8 characters</li>
+			<li class="rule invalid" data-rule="number"><span class="icon">✕</span>Password must contain 1 number</li>
+			<li class="rule invalid" data-rule="special"><span class="icon">✕</span>Password must contain 1 special character</li>
+			<li class="rule invalid" data-rule="case"><span class="icon">✕</span>Password must contain 1 upper case and 1 lower case letter</li>
+		</ul>
+		<button class="primary" id="submit" type="submit" disabled>Sign up</button>
+		<button class="oauth" type="button"><img src="https://www.google.com/favicon.ico" alt="Google" />Continue with Google</button>
+	</form>
+	<p class="muted" id="email-hint"></p>
+</div>
+
+<script type="module" src="./ex8.js"></script>
+</body></html>  

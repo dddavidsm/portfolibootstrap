@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercici 2 - Disseny Responsive</title>
+    <style>
+        /* ===== Variables de tema (mode clar per defecte) ===== */
+        :root {
+            --bg-page: #ecf0f1;
+            --bg-card: #ffffff;
+            --bg-header: #2c3e50;
+            --bg-nav: #34495e;
+            --bg-sidebar: #3498db;
+            --bg-image: #5dade2;
+            --text-primary: #2c3e50;
+            --text-secondary: #7f8c8d;
+            --text-on-dark: #ffffff;
+            --border-color: #bdc3c7;
+            --accent: #e74c3c;
+        }
+
+        /* ===== Tema fosc segons preferència del sistema ===== */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-page: #1a1a1a;
+                --bg-card: #2a2a2a;
+                --bg-header: #0d1b2a;
+                --bg-nav: #1b263b;
+                --bg-sidebar: #2471a3;
+                --bg-image: #1f618d;
+                --text-primary: #ecf0f1;
+                --text-secondary: #95a5a6;
+                --text-on-dark: #ecf0f1;
+                --border-color: #444444;
+                --accent: #c0392b;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-page);
+            color: var(--text-primary);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .page {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            max-width: 1200px;
+            margin: 0 auto;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* ===== Capçalera ===== */
+        .header {
+            background-color: var(--bg-header);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: var(--text-on-dark);
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .header-controls {
+            display: flex;
+            gap: 8px;
+        }
+
+        .header-controls span {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--text-on-dark);
+            opacity: 0.5;
+        }
+
+        /* ===== Navegació ===== */
+        .nav {
+            background-color: var(--bg-nav);
+            padding: 12px 20px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .nav a {
+            color: var(--text-on-dark);
+            text-decoration: none;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .nav a:hover { opacity: 1; }
+
+        /* ===== Layout principal ===== */
+        .layout {
+            display: grid;
+            gap: 0;
+        }
+
+        /* Imatge principal (hero) */
+        .hero {
+            background-color: var(--bg-image);
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-on-dark);
+            font-size: 18px;
+            position: relative;
+        }
+
+        .hero::after {
+            content: "🖼️";
+            font-size: 60px;
+        }
+
+        /* Articles / contingut */
+        .content {
+            padding: 25px;
+        }
+
+        .article {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .article:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+
+        .article h2 {
+            color: var(--text-primary);
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .article p {
+            color: var(--text-secondary);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            background-color: var(--bg-sidebar);
+            padding: 25px;
+            color: var(--text-on-dark);
+        }
+
+        .sidebar h3 {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 14px;
+        }
+
+        /* ===== MÒBIL (per defecte) - tot apilat verticalment ===== */
+        .layout {
+            grid-template-columns: 1fr;
+            grid-template-areas:
+                "hero"
+                "content"
+                "sidebar";
+        }
+
+        .hero     { grid-area: hero; }
+        .content  { grid-area: content; }
+        .sidebar  { grid-area: sidebar; }
+
+        /* ===== TAULETA: 600px ===== */
+        @media (min-width: 600px) {
+            .layout {
+                grid-template-columns: 2fr 1fr;
+                grid-template-areas:
+                    "hero    hero"
+                    "content sidebar";
+            }
+            .hero { min-height: 250px; }
+        }
+
+        /* ===== ESCRIPTORI: 1024px ===== */
+        @media (min-width: 1024px) {
+            .layout {
+                grid-template-columns: 1fr 2fr 1fr;
+                grid-template-areas:
+                    "hero    hero    sidebar"
+                    "content content sidebar";
+            }
+            .hero { min-height: 300px; }
+            .nav { padding: 15px 30px; }
+            .content { padding: 30px; }
+        }
+
+        .label {
+            text-align: center;
+            color: var(--text-secondary);
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <p class="label">Redimensiona la finestra · S'adapta automàticament al tema clar/fosc del sistema</p>
+
+    <div class="page">
+        <header class="header">
+            <div class="logo">El meu lloc web</div>
+            <div class="header-controls">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </header>
+
+        <nav class="nav">
+            <a href="#">Inici</a>
+            <a href="#">Productes</a>
+            <a href="#">Serveis</a>
+            <a href="#">Sobre nosaltres</a>
+            <a href="#">Contacte</a>
+        </nav>
+
+        <div class="layout">
+            <section class="hero"></section>
+
+            <main class="content">
+                <article class="article">
+                    <h2>Disseny responsive amb media queries</h2>
+                    <p>Aquest layout s'adapta automàticament a tres mides: escriptori, tauleta i mòbil. Utilitzem CSS Grid amb àrees nomenades per reorganitzar el contingut segons l'amplada del dispositiu.</p>
+                </article>
+
+                <article class="article">
+                    <h2>Suport per tema clar i fosc</h2>
+                    <p>Mitjançant la media query <code>prefers-color-scheme</code>, la pàgina detecta automàticament la preferència del sistema operatiu i aplica el tema corresponent sense necessitat d'interacció de l'usuari.</p>
+                </article>
+
+                <article class="article">
+                    <h2>Estructura semàntica</h2>
+                    <p>Utilitzem etiquetes HTML5 com <code>header</code>, <code>nav</code>, <code>main</code>, <code>article</code> i <code>aside</code> per garantir l'accessibilitat i el bon funcionament en tots els dispositius.</p>
+                </article>
+            </main>
+
+            <aside class="sidebar">
+                <h3>Enllaços ràpids</h3>
+                <ul>
+                    <li>Notícies recents</li>
+                    <li>Articles destacats</li>
+                    <li>Categories populars</li>
+                    <li>Contacte directe</li>
+                    <li>Xarxes socials</li>
+                    <li>Política de privacitat</li>
+                </ul>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>
